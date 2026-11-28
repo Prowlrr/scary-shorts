@@ -1,0 +1,32 @@
+{
+ "style": "chat",
+ "title": "Unknown Number Texted Me: \"I Closed Your Window for You\" (Part 1) #shorts #textstory #scarystories",
+ "description": "I live on the fourth floor. Someone keeps texting me from inside my apartment.\n\nFollow for new stories every day.\n\n#textstory #shorts #scarystory #creepy",
+ "tags": ["text story", "scary texts", "unknown number", "text message story", "scary stories", "creepy", "shorts"],
+ "contact": "Unknown Number",
+ "avatar_color": "#455a64",
+ "theme": "dark",
+ "ambience": "rain",
+ "music": "tense",
+ "scary": true,
+ "voices": {"me": "female", "them": "british_m", "narrator": "narrator_f"},
+ "messages": [
+  {"from": "them", "text": "I closed your window for you. It's raining.", "typing": false},
+  {"from": "me", "text": "Who is this?"},
+  {"from": "them", "text": "You always forget the one by your desk."},
+  {"from": "me", "text": "I live on the fourth floor."},
+  {"from": "them", "text": "I know. The ledge is very narrow."},
+  {"from": "me", "text": "Wrong number. Blocking you."},
+  {"from": "system", "text": "Number blocked"},
+  {"from": "system", "text": "New message: Unknown Number", "sfx": ["notify"]},
+  {"from": "them", "text": "That doesn't work on me, Nora."},
+  {"from": "me", "text": "I'm not even home. I'm at work."},
+  {"from": "them", "text": "I know. I made your bed for when you get back."},
+  {"from": "me", "text": "Calling the police right now."},
+  {"from": "system", "text": "9:14 PM · Police at the apartment", "sfx": ["knock"]},
+  {"from": "me", "text": "They checked every room. Nobody. Window locked from inside."},
+  {"from": "them", "text": "Of course. I never stay where they look.", "pause": 0.6}
+ ],
+ "end": "When I got home, there were two toothbrushes in my cup. Part 2 tomorrow.",
+ "end_say": "When I got home, there were two toothbrushes in my cup. Part two tomorrow."
+}
