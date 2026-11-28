@@ -1,0 +1,121 @@
+{
+ "title": "Rule One: Never Rent Out Room Nine #shorts #scarystories",
+ "description": "The night clerk rules said never rent room nine. Nobody said what happens when you obey them.\n\nFollow for new scary stories every day.\n\n#scarystory #horrorstories #creepy #shorts",
+ "tags": [
+  "scary stories",
+  "motel horror",
+  "night shift rules",
+  "creepy",
+  "short horror story",
+  "shorts"
+ ],
+ "season": "autumn",
+ "ambience": "wind",
+ "voice": "narrator",
+ "speed": 1.03,
+ "beats": [
+  {
+   "text": "Rule one at the Pinecrest Motel: never rent out room nine.",
+   "scene": "door",
+   "people": 0,
+   "hook": "quiet",
+   "overlay": {"type": "alert", "header": "NIGHT CLERK RULES", "lines": ["NEVER RENT", "ROOM 9"], "red": [1]}
+  },
+  {
+   "text": "My manager told me that on my first night shift. Then he left. Fast.",
+   "scene": "town",
+   "people": 1,
+   "overlay": {"type": "sign", "name": "PINECREST MOTEL", "sub": "Vacancy"}
+  },
+  {
+   "text": "Rule two: if anyone asks for nine, say we're full.",
+   "scene": "livingroom",
+   "people": 0
+  },
+  {
+   "text": "At three AM, a woman in a wet coat asked for room nine.",
+   "scene": "door",
+   "people": 0,
+   "figure": true,
+   "overlay": {"type": "clock", "time": "3:02 AM"}
+  },
+  {
+   "text": "I said we were full. She just smiled and nodded.",
+   "scene": "livingroom",
+   "people": 0,
+   "mood": "scared"
+  },
+  {
+   "text": "Then I heard footsteps going down the hall.",
+   "scene": "hallway",
+   "people": 0,
+   "figure": true,
+   "flicker": true
+  },
+  {
+   "text": "The key to nine was gone from its hook.",
+   "scene": "hallway",
+   "people": 0,
+   "mood": "scared"
+  },
+  {
+   "text": "I called my manager. It rang and rang.",
+   "scene": "phone",
+   "overlay": {"type": "label", "text": "CALLING MANAGER..."}
+  },
+  {
+   "text": "So I opened room nine myself.",
+   "scene": "door",
+   "people": 0,
+   "sfx": ["creak"],
+   "transition": "fade"
+  },
+  {
+   "text": "Nobody inside. Dust everywhere. A guest book on the bed.",
+   "scene": "bedroom",
+   "people": 0
+  },
+  {
+   "text": "But the names weren't guests. They were night clerks. Twelve of them.",
+   "scene": "bedroom",
+   "people": 0,
+   "mood": "scared"
+  },
+  {
+   "text": "Every one had written the same line: I told her we were full.",
+   "scene": "bedroom",
+   "people": 0,
+   "flicker": true
+  },
+  {
+   "text": "The last line was in fresh ink. It was my name.",
+   "scene": "bedroom",
+   "people": 0,
+   "shake": true
+  },
+  {
+   "text": "Behind me, she whispered: every clerk turns me away. So I take the clerk.",
+   "scene": "face",
+   "shake": true,
+   "transition": "flash"
+  },
+  {
+   "text": "The rules were never meant to protect the guests.",
+   "scene": "hallway",
+   "people": 0,
+   "transition": "glitch"
+  },
+  {
+   "text": "They made sure she'd always have someone to take.",
+   "scene": "street",
+   "people": 0,
+   "figure": true
+  },
+  {
+   "text": "The next morning, my manager put a new sign in the window.",
+   "scene": "town",
+   "people": 2,
+   "overlay": {"type": "sign", "name": "NOW HIRING", "sub": "Night clerk. Start tonight."}
+  }
+ ]
+}
