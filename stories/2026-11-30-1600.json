@@ -1,0 +1,60 @@
+{
+ "style": "quiz",
+ "title": "Only 1 in 10 People Solve All 4 \"What Am I?\" Riddles #shorts #riddles",
+ "theme": "purple",
+ "label": "RIDDLE",
+ "description": "Four \"What am I?\" riddles, easy to hard. Number 4 gets almost everyone.\n\n#riddles #brainteaser #quiz #shorts",
+ "tags": [
+  "riddles",
+  "brain teasers",
+  "what am i riddles",
+  "quiz",
+  "riddles with answers",
+  "shorts"
+ ],
+ "voice": "british_f",
+ "speed": 1.05,
+ "music": "upbeat",
+ "questions": [
+  {
+   "q": "I'm full of holes, but I still hold water. What am I?",
+   "a": "A sponge",
+   "seconds": 3
+  },
+  {
+   "q": "What gets wetter the more it dries?",
+   "a": "A towel",
+   "options": [
+    "A towel",
+    "Rain",
+    "A river",
+    "Soap"
+   ],
+   "seconds": 3
+  },
+  {
+   "q": "I have keys but open no locks, and a space but no room. What am I?",
+   "a": "A keyboard",
+   "options": [
+    "A piano",
+    "A keyboard",
+    "A car",
+    "A hotel"
+   ],
+   "seconds": 4
+  },
+  {
+   "q": "The more you take, the more you leave behind. What am I?",
+   "a": "Footsteps",
+   "options": [
+    "Time",
+    "Photos",
+    "Footsteps",
+    "Money"
+   ],
+   "seconds": 5,
+   "why": "Every step leaves one behind."
+  }
+ ],
+ "outro": "How many did you get? Comment your score."
+}
