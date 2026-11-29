@@ -1,0 +1,102 @@
+{
+ "style": "chat",
+ "title": "Unknown Number Followed Me to My Sister's House (Part 2) #shorts #textstory #scarystories",
+ "description": "I ran to my sister's house to get away from him. He texted me from her hallway.\n\nFollow for new stories every day.\n\n#textstory #shorts #scarystory #creepy",
+ "tags": [
+  "text story",
+  "scary texts",
+  "unknown number",
+  "text message story",
+  "scary stories",
+  "creepy",
+  "shorts"
+ ],
+ "contact": "Unknown Number",
+ "avatar_color": "#455a64",
+ "theme": "dark",
+ "ambience": "drone",
+ "music": "tense",
+ "scary": true,
+ "voices": {
+  "me": "female",
+  "them": "british_m",
+  "narrator": "narrator_f"
+ },
+ "messages": [
+  {
+   "from": "them",
+   "text": "You moved my toothbrush, Nora. I put it back.",
+   "typing": false
+  },
+  {
+   "from": "me",
+   "text": "I'm not sleeping there tonight."
+  },
+  {
+   "from": "them",
+   "text": "I know. Your sister's couch is too short for you."
+  },
+  {
+   "from": "me",
+   "text": "How do you know where I am?"
+  },
+  {
+   "from": "them",
+   "text": "You left her porch light on. I turned it off."
+  },
+  {
+   "from": "me",
+   "text": "Mia is asleep. I'm waking her up."
+  },
+  {
+   "from": "them",
+   "text": "Let her sleep. She snores like you."
+  },
+  {
+   "from": "me",
+   "text": "What do you want from me?"
+  },
+  {
+   "from": "them",
+   "text": "Just to come home. Our home."
+  },
+  {
+   "from": "me",
+   "text": "It's MY apartment. You don't live there."
+  },
+  {
+   "from": "them",
+   "text": "Check your lease. Page four."
+  },
+  {
+   "from": "system",
+   "text": "Photo received: lease, page 4",
+   "sfx": [
+    "notify"
+   ]
+  },
+  {
+   "from": "me",
+   "text": "There's a second signature. In MY handwriting."
+  },
+  {
+   "from": "them",
+   "text": "You did. You just don't remember the nights.",
+   "pause": 0.6
+  },
+  {
+   "from": "system",
+   "text": "Footsteps in the hallway",
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "from": "them",
+   "text": "Don't scream. Your sister's door is open.",
+   "pause": 0.6
+  }
+ ],
+ "end": "Mia's bed was empty. Her phone lit up: Unknown Number. Part 3 tomorrow.",
+ "end_say": "Mia's bed was empty. Her phone lit up. Unknown Number. Part three tomorrow."
+}
