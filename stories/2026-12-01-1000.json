@@ -1,0 +1,123 @@
+{
+ "title": "My Daughter's Imaginary Friend Knows My Childhood Nickname #shorts #scarystories",
+ "description": "Nobody has called me Bug in thirty years. Then my daughter's imaginary friend did.\n\nFollow for new scary stories every day.\n\n#scarystory #horrorstories #creepy #shorts",
+ "tags": [
+  "scary stories",
+  "imaginary friend",
+  "creepy kids",
+  "lake horror",
+  "short horror story",
+  "shorts"
+ ],
+ "season": "fog",
+ "ambience": "musicbox",
+ "voice": "male2",
+ "speed": 0.98,
+ "beats": [
+  {
+   "text": "My daughter's imaginary friend calls me Bug. Nobody has called me that in thirty years.",
+   "scene": "bedroom",
+   "people": 1,
+   "overlay": {"type": "label", "text": "\"TELL BUG I SAID HI\""}
+  },
+  {
+   "text": "We had just moved back into my childhood home, by the lake.",
+   "scene": "lake",
+   "people": 0,
+   "overlay": {"type": "sign", "name": "GREYWATER LAKE", "sub": "No swimming after dark"}
+  },
+  {
+   "text": "Lily said her friend Danny lived here before us.",
+   "scene": "livingroom",
+   "people": 1
+  },
+  {
+   "text": "I had a twin brother named Danny.",
+   "scene": "kitchen",
+   "people": 0,
+   "mood": "scared",
+   "shake": true
+  },
+  {
+   "text": "He drowned in that lake when we were seven. I was supposed to be watching him.",
+   "scene": "lake",
+   "people": 0,
+   "figure": true,
+   "transition": "fade"
+  },
+  {
+   "text": "Lily drew him for me. Wet hair. My old striped shirt.",
+   "scene": "livingroom",
+   "people": 1,
+   "mood": "scared"
+  },
+  {
+   "text": "Every night, she whispered to the dark corner of her room.",
+   "scene": "bedroom",
+   "people": 1,
+   "figure": true,
+   "flicker": true
+  },
+  {
+   "text": "Then she asked me why Danny says the water is still so cold.",
+   "scene": "bedroom",
+   "people": 1,
+   "mood": "scared"
+  },
+  {
+   "text": "That night, at two AM, her bed was empty.",
+   "scene": "bedroom",
+   "people": 0,
+   "shake": true,
+   "overlay": {"type": "clock", "time": "2:07 AM"}
+  },
+  {
+   "text": "The back door was wide open. Fog everywhere.",
+   "scene": "door",
+   "people": 0,
+   "transition": "glitch",
+   "sfx": ["creak"]
+  },
+  {
+   "text": "I ran through the trees, screaming her name.",
+   "scene": "forest",
+   "people": 0,
+   "sfx": ["footsteps"]
+  },
+  {
+   "text": "Lily was standing at the very end of the dock. Asleep.",
+   "scene": "lake",
+   "people": 1,
+   "mood": "scared"
+  },
+  {
+   "text": "One more step and she would be gone.",
+   "scene": "lake",
+   "people": 1,
+   "shake": true,
+   "sfx": ["heartbeat"]
+  },
+  {
+   "text": "But a small, wet hand was holding on to her coat.",
+   "scene": "face",
+   "shake": true
+  },
+  {
+   "text": "I carried her home. Little wet footprints followed us, then stopped.",
+   "scene": "cabin",
+   "people": 0,
+   "transition": "fade"
+  },
+  {
+   "text": "Lily says Danny can rest now. He only stayed so I wouldn't lose anyone else.",
+   "scene": "bedroom",
+   "people": 1
+  },
+  {
+   "text": "But this morning, she asked me who the other kids at the lake are.",
+   "scene": "lake",
+   "people": 0,
+   "figure": true
+  }
+ ]
+}
