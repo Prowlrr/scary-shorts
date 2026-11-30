@@ -1,0 +1,42 @@
+{
+ "style": "wyr",
+ "title": "Pick a Superpower. Every One Has a Price. #shorts #wouldyourather",
+ "description": "Three superpowers, three hidden costs. Which one is still worth it after the catch?\n\n#wouldyourather #thisorthat #quiz #shorts",
+ "tags": [
+  "would you rather",
+  "would you rather superpowers",
+  "this or that",
+  "choose one",
+  "superpower with a catch",
+  "shorts"
+ ],
+ "theme": "sunset",
+ "label": "WHICH POWER?",
+ "voice": "narrator_f",
+ "speed": 1.04,
+ "music": "tense",
+ "ambience": "none",
+ "scary": false,
+ "questions": [
+  {
+   "a": "Read every mind in the room",
+   "b": "Become invisible whenever you want",
+   "seconds": 3,
+   "a_catch": "Everyone in the room can hear you reading."
+  },
+  {
+   "a": "Rewind time by ten seconds",
+   "b": "Pause time for one minute",
+   "seconds": 3,
+   "b_catch": "Something else keeps moving while time is paused."
+  },
+  {
+   "a": "Never need to sleep again",
+   "b": "Never forget a single thing",
+   "seconds": 4,
+   "a_catch": "You'll see what walks around while everyone sleeps.",
+   "b_catch": "Including the night you've worked so hard to forget."
+  }
+ ],
+ "outro": "Which power would you keep? Tell me in the comments."
+}
