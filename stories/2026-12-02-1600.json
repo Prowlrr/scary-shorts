@@ -1,0 +1,128 @@
+{
+ "title": "I Filmed My Sleep Paralysis. I Wasn't the One in Bed. #shorts #scarystories",
+ "description": "Every night something stands in the corner of my room. So I filmed it.\n\nFollow for new scary stories every day.\n\n#scarystory #horrorstories #creepy #shorts",
+ "tags": [
+  "scary stories",
+  "sleep paralysis",
+  "doppelganger",
+  "creepy",
+  "short horror story",
+  "shorts"
+ ],
+ "season": "summer",
+ "ambience": "crickets",
+ "voice": "narrator_f",
+ "speed": 1.03,
+ "beats": [
+  {
+   "text": "Every night I wake up frozen, and something is standing in the corner of my room.",
+   "scene": "face",
+   "hook": "flash"
+  },
+  {
+   "text": "It's always four oh six. I can't move. I can't scream.",
+   "scene": "bedroom",
+   "people": 0,
+   "figure": true,
+   "overlay": {"type": "clock", "time": "4:06 AM"}
+  },
+  {
+   "text": "It just stands there, facing the wall.",
+   "scene": "bedroom",
+   "people": 0,
+   "figure": true,
+   "flicker": true
+  },
+  {
+   "text": "My doctor called it sleep paralysis. Stress. Very common.",
+   "scene": "street",
+   "people": 4,
+   "overlay": {"type": "sign", "name": "PINE STREET SLEEP CLINIC", "sub": "Walk-ins welcome"}
+  },
+  {
+   "text": "My roommate Jess laughed and told me to film it.",
+   "scene": "livingroom",
+   "people": 2
+  },
+  {
+   "text": "So I propped my phone on the dresser and hit record.",
+   "scene": "phone",
+   "overlay": {"type": "label", "text": "REC - NIGHT 1"}
+  },
+  {
+   "text": "In the morning, I watched it over breakfast.",
+   "scene": "kitchen",
+   "people": 1
+  },
+  {
+   "text": "At four oh six, I get out of bed.",
+   "scene": "bedroom",
+   "people": 1,
+   "transition": "glitch",
+   "sfx": ["static"]
+  },
+  {
+   "text": "I walk to the corner and stand there, facing the wall.",
+   "scene": "hallway",
+   "people": 0,
+   "figure": true,
+   "shake": true
+  },
+  {
+   "text": "But my bed isn't empty.",
+   "scene": "bedroom",
+   "people": 0,
+   "mood": "scared",
+   "sfx": ["heartbeat"]
+  },
+  {
+   "text": "Something is lying under my blanket. Watching me. Wearing my face.",
+   "scene": "face",
+   "shake": true
+  },
+  {
+   "text": "At dawn, it gets up, and I lie back down where it was.",
+   "scene": "window",
+   "people": 0,
+   "transition": "fade"
+  },
+  {
+   "text": "I showed Jess. She went white.",
+   "scene": "livingroom",
+   "people": 1,
+   "mood": "scared"
+  },
+  {
+   "text": "She asked, then who's been making my coffee every morning?",
+   "scene": "kitchen",
+   "people": 1,
+   "shake": true
+  },
+  {
+   "text": "Jess moved out that weekend.",
+   "scene": "door",
+   "people": 1,
+   "sfx": ["creak"]
+  },
+  {
+   "text": "Tonight I drank three coffees and left every light on.",
+   "scene": "livingroom",
+   "people": 0,
+   "flicker": true
+  },
+  {
+   "text": "At four oh six, the lights went out.",
+   "scene": "bedroom",
+   "people": 0,
+   "shake": true,
+   "overlay": {"type": "clock", "time": "4:06 AM"}
+  },
+  {
+   "text": "And I opened my eyes. I couldn't move.",
+   "scene": "bedroom",
+   "people": 0,
+   "figure": true,
+   "transition": "fade"
+  }
+ ]
+}
