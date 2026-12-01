@@ -1,0 +1,45 @@
+{
+ "style": "chat",
+ "title": "Unknown Number Was Living Behind My Wardrobe (Part 3) #shorts #textstory #scarystories",
+ "description": "He took my sister to my apartment. When I got there, I finally found out where he'd been hiding.\n\nFollow for new stories every day.\n\n#textstory #shorts #scarystory #creepy",
+ "tags": [
+  "text story",
+  "scary texts",
+  "unknown number",
+  "text message story",
+  "scary stories",
+  "creepy",
+  "shorts"
+ ],
+ "contact": "Unknown Number",
+ "avatar_color": "#455a64",
+ "theme": "dark",
+ "ambience": "wind",
+ "music": "tense",
+ "scary": true,
+ "voices": {
+  "me": "female",
+  "them": "british_m",
+  "narrator": "narrator_f"
+ },
+ "messages": [
+  {"from": "them", "text": "Mia is safe. She's in your bathtub.", "typing": false},
+  {"from": "me", "text": "You took her to MY apartment?"},
+  {"from": "them", "text": "Our apartment. Come home, Nora."},
+  {"from": "system", "text": "2:41 AM · Driving across town"},
+  {"from": "me", "text": "I'm outside. The chain is on from inside."},
+  {"from": "them", "text": "Spare key's under the plant. I put it back."},
+  {"from": "system", "text": "Door unlocked", "sfx": ["creak"]},
+  {"from": "me", "text": "Mia's in the tub. Tied up. Breathing."},
+  {"from": "me", "text": "Where ARE you?"},
+  {"from": "them", "text": "Open your wardrobe.", "pause": 0.6},
+  {"from": "system", "text": "The wardrobe has no back panel", "sfx": ["heartbeat"]},
+  {"from": "me", "text": "There's a hole into 4B. That unit's been empty for years."},
+  {"from": "them", "text": "Not empty, Nora. Just quiet."},
+  {"from": "system", "text": "Police enter apartment 4B", "sfx": ["knock"]},
+  {"from": "me", "text": "They found a mattress. And hundreds of photos of me asleep."},
+  {"from": "them", "text": "Goodnight, Nora. I'll miss your snoring.", "pause": 0.6}
+ ],
+ "end": "They caught him in 4B's crawlspace. He'd lived behind my wardrobe for three years.",
+ "end_say": "They caught him in the crawlspace of four B. He'd lived behind my wardrobe for three years."
+}
