@@ -1,0 +1,33 @@
+{
+ "style": "chat",
+ "title": "A Stranger Texted Me: \"Your Dog Brought Me Another Sock\" #shorts #textstory",
+ "description": "My dog has been sneaking out every morning. A stranger finally texted me why.\n\nFollow for new stories every day.\n\n#textstory #shorts #wholesome #dogs",
+ "tags": ["text story", "text message story", "wholesome texts", "dog stories", "wholesome", "shorts"],
+ "contact": "New Number",
+ "avatar_color": "#6d4c41",
+ "theme": "green",
+ "ambience": "quiet",
+ "music": "upbeat",
+ "scary": false,
+ "voices": {"me": "female2", "them": "narrator", "narrator": "narrator_f"},
+ "messages": [
+  {"from": "them", "text": "Your dog brought me another sock.", "typing": false},
+  {"from": "me", "text": "Sorry, who is this??", "say": "Sorry, who is this?"},
+  {"from": "them", "text": "Number was on his collar. Brown dog. One ear up."},
+  {"from": "me", "text": "Biscuit?? He's asleep on my bed.", "say": "Biscuit? He's asleep on my bed."},
+  {"from": "them", "text": "He comes every morning at 7. Through the fence gap.", "pause": 0.4},
+  {"from": "them", "text": "Drops one sock. Stays for toast. Leaves at 8."},
+  {"from": "me", "text": "Every morning?? Since when?", "say": "Every morning? Since when?"},
+  {"from": "them", "text": "Since my wife passed. Last March."},
+  {"from": "me", "text": "Oh. I'm so sorry.", "pause": 0.6},
+  {"from": "them", "text": "Don't be. He's the only one who visits."},
+  {"from": "system", "text": "Photo: a basket full of socks"},
+  {"from": "them", "text": "I counted. 214 socks.", "say": "I counted. Two hundred and fourteen socks."},
+  {"from": "me", "text": "THAT'S where they all went", "say": "That's where they all went!"},
+  {"from": "them", "text": "I'd like to give them back. If that's all right."},
+  {"from": "me", "text": "Only if you come for breakfast. Tomorrow, 7?", "say": "Only if you come for breakfast. Tomorrow, seven?"},
+  {"from": "them", "text": "I'll bring the toast.", "pause": 0.5}
+ ],
+ "end": "Now Biscuit walks him home every morning. Still carrying a sock.",
+ "end_say": "Now Biscuit walks him home every morning. Still carrying a sock."
+}
