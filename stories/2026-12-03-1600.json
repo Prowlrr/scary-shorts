@@ -1,0 +1,59 @@
+{
+ "style": "quiz",
+ "title": "4 Brain Teasers That Fool Smart People #shorts #brainteaser",
+ "description": "Number 3 gets almost everyone. Did it get you?\n\n#riddles #brainteaser #quiz #shorts",
+ "tags": [
+  "riddles",
+  "brain teasers",
+  "quiz",
+  "riddles with answers",
+  "logic puzzles",
+  "shorts"
+ ],
+ "theme": "blue",
+ "label": "PUZZLE",
+ "voice": "male",
+ "speed": 1.0,
+ "music": "upbeat",
+ "questions": [
+  {
+   "q": "Which word is spelled wrong in every dictionary?",
+   "a": "Wrong",
+   "seconds": 3
+  },
+  {
+   "q": "Mary's father has five daughters: Nana, Nene, Nini, Nono. Name the fifth.",
+   "a": "Mary",
+   "options": [
+    "Nunu",
+    "Nina",
+    "Mary",
+    "Nana"
+   ],
+   "seconds": 4
+  },
+  {
+   "q": "A bat and a ball cost $1.10 together. The bat costs $1 more than the ball. How much is the ball?",
+   "a": "5 cents",
+   "options": [
+    "10 cents",
+    "5 cents",
+    "1 cent",
+    "15 cents"
+   ],
+   "seconds": 4
+  },
+  {
+   "q": "A doctor gives you 3 pills and says take one every half hour. How long until they're all gone?",
+   "a": "1 hour",
+   "options": [
+    "90 minutes",
+    "1 hour",
+    "30 minutes",
+    "2 hours"
+   ],
+   "seconds": 4
+  }
+ ],
+ "outro": "How many did you get? Comment your score."
+}
