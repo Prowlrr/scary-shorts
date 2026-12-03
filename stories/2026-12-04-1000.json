@@ -1,0 +1,134 @@
+{
+ "title": "The Tow Truck Driver Said: Never Look at the Hitchhikers #shorts #scarystories",
+ "description": "They weren't waving hello. They were waving me out.\n\nFollow for new scary stories every day.\n\n#scarystory #horrorstories #creepy #shorts",
+ "tags": [
+  "scary stories",
+  "hitchhiker",
+  "road trip horror",
+  "creepy",
+  "short horror story",
+  "shorts"
+ ],
+ "season": "rain",
+ "ambience": "rain",
+ "voice": "narrator",
+ "speed": 1.04,
+ "beats": [
+  {
+   "text": "Never look at the hitchhikers on Route Nine. The tow truck driver said it twice.",
+   "scene": "road",
+   "people": 1,
+   "hook": "quiet",
+   "overlay": {
+    "type": "label",
+    "text": "DON'T LOOK AT THEM."
+   }
+  },
+  {
+   "text": "My car died at midnight, forty miles from anywhere.",
+   "scene": "road",
+   "people": 0,
+   "overlay": {
+    "type": "clock",
+    "time": "12:04 AM"
+   }
+  },
+  {
+   "text": "Then headlights. A tow truck. A kind old man named Hollis.",
+   "scene": "street",
+   "people": 1,
+   "transition": "fade"
+  },
+  {
+   "text": "A mile later, a woman in a yellow raincoat, waving.",
+   "scene": "forest",
+   "people": 0,
+   "figure": true
+  },
+  {
+   "text": "Don't look, Hollis said. They're not people anymore.",
+   "scene": "window",
+   "mood": "scared",
+   "figure": true
+  },
+  {
+   "text": "Then a man with a backpack. Then a boy with a flashlight.",
+   "scene": "forest",
+   "people": 2,
+   "figure": true
+  },
+  {
+   "text": "They weren't waving at him. They were waving at me.",
+   "scene": "road",
+   "people": 3,
+   "shake": true
+  },
+  {
+   "text": "I searched the road's name.",
+   "scene": "phone",
+   "overlay": {
+    "type": "alert",
+    "header": "ROUTE 9",
+    "lines": [
+     "14 DRIVERS MISSING SINCE 1998.",
+     "ALL LAST SEEN WAITING FOR A TOW."
+    ],
+    "red": [
+     1
+    ]
+   }
+  },
+  {
+   "text": "The first photo was a woman in a yellow raincoat.",
+   "scene": "phone",
+   "flicker": true,
+   "transition": "glitch"
+  },
+  {
+   "text": "They weren't waving hello. They were waving me out.",
+   "scene": "road",
+   "people": 3,
+   "shake": true,
+   "transition": "flash"
+  },
+  {
+   "text": "At the next stop sign, I opened the door and ran.",
+   "scene": "street",
+   "people": 0,
+   "sfx": [
+    "footsteps"
+   ]
+  },
+  {
+   "text": "Hollis didn't chase me. He just smiled and said, there's always another storm.",
+   "scene": "face"
+  },
+  {
+   "text": "I hid in a little graveyard until sunrise.",
+   "scene": "cemetery",
+   "people": 0
+  },
+  {
+   "text": "The sheriff found my car in a ditch. No tire tracks. No Hollis.",
+   "scene": "town",
+   "people": 3,
+   "overlay": {
+    "type": "sign",
+    "name": "COUNTY SHERIFF",
+    "sub": "Route 9 Station"
+   }
+  },
+  {
+   "text": "Now, every storm, I drive back to Route Nine.",
+   "scene": "road",
+   "people": 0,
+   "transition": "fade"
+  },
+  {
+   "text": "I stand in the rain beside the others. Someone has to wave the next one out.",
+   "scene": "road",
+   "people": 3,
+   "shake": true
+  }
+ ]
+}
