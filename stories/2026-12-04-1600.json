@@ -1,0 +1,42 @@
+{
+ "style": "wyr",
+ "title": "Only Brave People Pick B (Every Choice Has a Catch) #shorts #wouldyourather",
+ "description": "Three creepy choices, three hidden catches. Which ones would you still pick?\n\n#wouldyourather #thisorthat #quiz #shorts",
+ "tags": [
+  "would you rather",
+  "would you rather scary",
+  "creepy would you rather",
+  "this or that",
+  "choose one",
+  "shorts"
+ ],
+ "theme": "night",
+ "label": "PICK ONE",
+ "voice": "british_f",
+ "speed": 1.05,
+ "music": "tense",
+ "ambience": "wind",
+ "scary": true,
+ "questions": [
+  {
+   "a": "Your reflection blinks a second too late",
+   "b": "Your shadow stays behind when you leave a room",
+   "seconds": 3,
+   "b_catch": "It's been learning to open doors without you."
+  },
+  {
+   "a": "Babysit a child who never blinks",
+   "b": "Housesit a home with one locked room",
+   "seconds": 3,
+   "b_catch": "The owners say they don't have a locked room."
+  },
+  {
+   "a": "Be the only person who can see the tall man",
+   "b": "Be the only person the tall man can see",
+   "seconds": 4,
+   "a_catch": "He just noticed that you can see him.",
+   "b_catch": "He's been standing at the foot of your bed."
+  }
+ ],
+ "outro": "A or B? Comment your picks, if you dare."
+}
