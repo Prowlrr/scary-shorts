@@ -7,7 +7,7 @@ keeps viewers watching to the end. No narration needed, but an optional short sp
 story.json
 {
   "style": "sim",
-  "variant": "escape" | "race",
+  "variant": "escape" | "race" | "grow",
   "title", "description",
   "hook": "Every time a ball escapes, 2 more spawn",   # big text, top of screen for the whole video
   "seconds": 40,                                       # 20-58
@@ -143,6 +143,66 @@ def run_escape(cfg, frame_cb, add_sound):
                 add_sound(t_now[0], note(1046.5 * (1 + (stats["escaped"] % 5) * 0.122), 0.5, 0.2, "bell"))
                 spawn(int(cfg.get("spawn", 2)))
         frame_cb(f, {"kind": "escape", "balls": balls, "rings": rings, "radii": radii, "gap": gap, "cx": cx, "cy": cy, "stats": stats, "t": t_now[0]})
+
+
+# ------------------------------------------------------------------ GROW (one ball grows with every bounce until it fills the ring)
+def run_grow(cfg, frame_cb, add_sound):
+    rnd = random.Random(cfg.get("seed", 1))
+    space = pymunk.Space(); space.gravity = (0, cfg.get("gravity", 1100))
+    cx, cy, R = W / 2, H * 0.53, 440
+    body = pymunk.Body(body_type=pymunk.Body.STATIC); body.position = (cx, cy)
+    n = 96
+    segs = []
+    for j in range(n):
+        a0 = j / n * 2 * math.pi; a1 = (j + 1) / n * 2 * math.pi
+        sgm = pymunk.Segment(body, (R * math.cos(a0), R * math.sin(a0)), (R * math.cos(a1), R * math.sin(a1)), 6)
+        sgm.elasticity = 1.0; sgm.collision_type = 2; segs.append(sgm)
+    space.add(body, *segs)
+    pal = PALETTES[cfg.get("palette", "sunset")]
+    st = {"r": cfg.get("start_r", 14.0), "bounces": 0, "grow": cfg.get("grow_px", 3.2)}
+    b = pymunk.Body(1, pymunk.moment_for_circle(1, 0, st["r"])); b.position = (cx + rnd.uniform(-60, 60), cy - 150)
+    b.velocity = (rnd.uniform(-300, 300), 0)
+    holder = {"c": None}
+
+    def make_circle(r):
+        if holder["c"] is not None:
+            space.remove(holder["c"])
+        c = pymunk.Circle(b, r); c.elasticity = 1.0; c.friction = 0; c.collision_type = 1
+        space.add(c); holder["c"] = c
+
+    space.add(b); make_circle(st["r"])
+    notes = Notes(cfg.get("scale", "lydian"), 196.0)
+    t_now = [0.0]; pending = [False]; last = [-1.0]
+
+    def hit(arb, sp, data):
+        if t_now[0] - last[0] > 0.05:
+            last[0] = t_now[0]; pending[0] = True; add_sound(t_now[0], notes.next())
+        return True
+
+    space.on_collision(1, 2, begin=hit)
+    total = cfg.get("seconds", 40)
+    trail = []
+    done_at = None
+    for f in range(int(total * FPS)):
+        for _ in range(4):
+            space.step(1 / (FPS * 4))
+        t_now[0] = f / FPS
+        if pending[0] and done_at is None:
+            pending[0] = False; st["bounces"] += 1; st["r"] = min(R - 8, st["r"] + st["grow"])
+            v = b.velocity; make_circle(st["r"])
+            sp = max(v.length, 900); b.velocity = v.normalized() * sp * 1.01
+        p = b.position
+        d = math.hypot(p.x - cx, p.y - cy)
+        if d + st["r"] > R - 6:  # keep inside after growth
+            nx, ny = (p.x - cx) / max(d, 1e-6), (p.y - cy) / max(d, 1e-6)
+            b.position = (cx + nx * (R - 6 - st["r"]), cy + ny * (R - 6 - st["r"]))
+        trail.append((b.position.x, b.position.y, st["r"])); trail[:] = trail[-6:]
+        if st["r"] >= R - 20 and done_at is None:
+            done_at = t_now[0]; add_sound(t_now[0], note(523.25, 1.2, 0.35, "bell")); add_sound(t_now[0] + 0.15, note(784, 1.2, 0.3, "bell"))
+        frame_cb(f, {"kind": "grow", "cx": cx, "cy": cy, "R": R, "r": st["r"], "trail": list(trail), "bounces": st["bounces"],
+                     "pal": pal, "done": done_at, "t": t_now[0]})
+        if done_at is not None and t_now[0] - done_at > 2.0:
+            break
 
 
 # ------------------------------------------------------------------ RACE (marble plinko race with elimination)
@@ -319,6 +379,21 @@ class Painter:
             for txt, f_, y, c in (("WINNER", self.midf, H * 0.45, (255, 220, 90)), (nm.upper(), self.bigf, H * 0.5, (255, 255, 255)),
                                   ("Who did you pick?", self.midf, H * 0.62, (220, 220, 220))):
                 d.text((W / 2 - d.textlength(txt, font=f_) / 2, y), txt, font=f_, fill=c, stroke_width=6, stroke_fill=(0, 0, 0))
+        if k == "grow":
+            d.ellipse([st["cx"] - st["R"] - 6, st["cy"] - st["R"] - 6, st["cx"] + st["R"] + 6, st["cy"] + st["R"] + 6], outline=(255, 255, 255), width=12)
+            pal = st["pal"]
+            for j, (x, y, r) in enumerate(st["trail"][:-1]):
+                col = pal[(st["bounces"] + j) % len(pal)]
+                d.ellipse([x - r, y - r, x + r, y + r], fill=tuple(int(c * (0.2 + 0.12 * j)) for c in col))
+            x, y, r = st["trail"][-1]
+            col = pal[st["bounces"] % len(pal)]
+            d.ellipse([x - r, y - r, x + r, y + r], fill=col, outline=(255, 255, 255), width=5)
+            pct = min(100, int(100 * (r / (st["R"] - 20)) ** 2))
+            for txt, y0, c in ((f"BOUNCES: {st['bounces']}", H - 330, (255, 255, 255)), (f"FILLED: {pct}%", H - 250, (255, 220, 90))):
+                d.text((W / 2 - d.textlength(txt, font=self.midf) / 2, y0), txt, font=self.midf, fill=c, stroke_width=5, stroke_fill=(0, 0, 0))
+            if st["done"] is not None:
+                txt = self.cfg.get("end_text", "IT FILLED THE CIRCLE!")
+                d.text((W / 2 - d.textlength(txt, font=self.midf) / 2, H * 0.53 - 30), txt, font=self.midf, fill=(255, 255, 255), stroke_width=6, stroke_fill=(0, 0, 0))
         self.hook_text(d, st["t"])
         return img
 
@@ -352,13 +427,15 @@ def render(story, out, models=None, preview_dir=None):
         if preview_dir:
             if f in {int(FPS * x) for x in (1, total * 0.35, total * 0.7, total - 1)} or st["kind"] in ("race_out", "race_win") and f % 40 == 0:
                 p = os.path.join(preview_dir, f"f{f:05d}.png"); painter.draw(st).save(p); previews.append(p)
-            elif st["kind"] == "escape":
+            elif st["kind"] in ("escape", "grow"):
                 painter.draw(st) if f % 3 == 0 else None
             return
         pr.stdin.write(painter.draw(st).tobytes())
 
     if cfg.get("variant", "escape") == "race":
         run_race(cfg, frame_cb, add_sound)
+    elif cfg.get("variant") == "grow":
+        run_grow(cfg, frame_cb, add_sound)
     else:
         run_escape(cfg, frame_cb, add_sound)
     if preview_dir:

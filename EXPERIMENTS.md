@@ -1,5 +1,15 @@
 # Format experiments: what we post and how we decide
 
+## >>> CURRENT PLAN (owner, 2026-12-04): read this first; it overrides anything below <<<
+- **Format: physics simulations only** (`"style": "sim"`, guide: guides/sim.md). Variants rotate: ROTATION = escape, race, grow, race, escape, grow (never the same variant twice in a row). The chat, cartoon, quiz, wyr and footage formats are retired by the owner ("stop doing the same content"). Their history stays below for reference.
+- **Posting quota: Metricool's free plan publishes at most 20 posts per calendar month** (posts over the cap fail with "You have reached your Metricool account limit", as happened on 2026-11-30). The owner chose to stay on the free plan and post less.
+- **Slot: 16:00 Europe/Berlin** (Metricool's best time), at most one post a day. Each run decides whether today gets a post:
+  1. USED = number of this calendar month's Metricool posts with status PUBLISHED or PENDING (ignore drafts and ERROR). REMAINING = 20 − USED. If REMAINING ≤ 0, don't post; report "monthly cap reached".
+  2. DAYS_LEFT = days from today through the last day of the month (inclusive). GAP = DAYS_LEFT / REMAINING.
+  3. Post today only if the last non-draft post was at least floor(GAP) days ago (minimum 1 day), so the quota spreads evenly over the month (e.g. 12 left with 27 days left means every 2nd day; a fresh month of 20 posts over 31 days means most days).
+- Judge sims by views after 72 h (see Evaluating). Inside the sim format, the best variant can get an extra ROTATION place once each variant has 3 judged videos.
+
+
 Started 2026-11-21 after the found-footage run flopped. Voices: since 2026-11-21 all formats use voice.py (full Kokoro model, best-rated voices blended, natural pacing, room EQ) to sound less like AI; story JSON may set "voice" (narrator, narrator_f, male, male2, female, female2, british_m, british_f) and "speed" (~0.95–1.05). Channel data so far (YouTube views, checked 2026-11-21):
 
 | Video | Format | Length | Views |
