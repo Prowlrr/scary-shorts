@@ -1108,6 +1108,9 @@ if __name__ == "__main__":
     elif story.get("style") in ("chat", "quiz", "wyr"):
         import formats
         res, dur = formats.render(story, a[1] if len(a) > 1 else "out.mp4", models, prev)
+    elif story.get("style") == "whatif":
+        import whatif
+        res, dur = whatif.render(story, a[1] if len(a) > 1 else "out.mp4", models, prev)
     elif story.get("style") == "footage":
         import footage
         res, dur = footage.render(story, a[1] if len(a) > 1 else "out.mp4", models, prev)
