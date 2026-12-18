@@ -38,3 +38,4 @@ Before writing, read the last 6 lines of posted.md and change at least 4 of thes
 ## Checks
 - Duration 20–58 s; file under 90 MB.
 - Look at 4 frames: the hook text is readable, the counter or leaderboard is visible, and the ending (counter high / circle filled / winner screen) happened. If an escape run ends with fewer than 30 balls, raise `gap_deg` or `spin` (or lower `gravity`) and re-render. If a grow run never fills, raise `grow_px` or `seconds`.
+- Race: the run stops at `seconds`, and if heats are left it crowns a winner early with several marbles still in. Check that the last heat shown is HEAT (racers − 1) with 2 marbles; if not, use fewer racers or another seed (rough guide: ~6–7 s per heat).
